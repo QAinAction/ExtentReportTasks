@@ -7,7 +7,7 @@ using System.Text;
 using Reqnroll;
 using System.Threading.Tasks;
 
-namespace CompetitionAutomationtest.Pages
+namespace ExtentReportTasks.Pages
 {
     public class LoginPage
     {

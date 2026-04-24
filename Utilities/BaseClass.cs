@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace CompetitionAutomationtest.Utilities
+namespace ExtentReportTasks.Utilities
 {
     public class BaseClass
     {

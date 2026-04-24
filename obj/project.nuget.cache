@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "liqbjOlDSCY=",
+  "dgSpecHash": "XfLe1cmpgMM=",
   "success": true,
-  "projectFilePath": "C:\\Users\\jesse\\OneDrive\\Desktop\\Lija MVP projects\\competitionTests\\competitionTests.csproj",
+  "projectFilePath": "C:\\Users\\jesse\\OneDrive\\Desktop\\Projectz\\ExtentReportTasks\\ExtentReportTasks.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\jesse\\.nuget\\packages\\cucumber.cucumberexpressions\\17.1.0\\cucumber.cucumberexpressions.17.1.0.nupkg.sha512",
     "C:\\Users\\jesse\\.nuget\\packages\\cucumber.htmlformatter\\21.15.1\\cucumber.htmlformatter.21.15.1.nupkg.sha512",
@@ -36,9 +36,9 @@
     "C:\\Users\\jesse\\.nuget\\packages\\reqnroll\\3.2.0\\reqnroll.3.2.0.nupkg.sha512",
     "C:\\Users\\jesse\\.nuget\\packages\\reqnroll.nunit\\3.2.0\\reqnroll.nunit.3.2.0.nupkg.sha512",
     "C:\\Users\\jesse\\.nuget\\packages\\reqnroll.tools.msbuild.generation\\3.2.0\\reqnroll.tools.msbuild.generation.3.2.0.nupkg.sha512",
-    "C:\\Users\\jesse\\.nuget\\packages\\selenium.support\\4.41.0\\selenium.support.4.41.0.nupkg.sha512",
-    "C:\\Users\\jesse\\.nuget\\packages\\selenium.webdriver\\4.41.0\\selenium.webdriver.4.41.0.nupkg.sha512",
-    "C:\\Users\\jesse\\.nuget\\packages\\selenium.webdriver.chromedriver\\146.0.7680.15300\\selenium.webdriver.chromedriver.146.0.7680.15300.nupkg.sha512",
+    "C:\\Users\\jesse\\.nuget\\packages\\selenium.support\\4.43.0\\selenium.support.4.43.0.nupkg.sha512",
+    "C:\\Users\\jesse\\.nuget\\packages\\selenium.webdriver\\4.43.0\\selenium.webdriver.4.43.0.nupkg.sha512",
+    "C:\\Users\\jesse\\.nuget\\packages\\selenium.webdriver.chromedriver\\147.0.7727.11700\\selenium.webdriver.chromedriver.147.0.7727.11700.nupkg.sha512",
     "C:\\Users\\jesse\\.nuget\\packages\\seleniumextras.waithelpers\\1.0.2\\seleniumextras.waithelpers.1.0.2.nupkg.sha512",
     "C:\\Users\\jesse\\.nuget\\packages\\system.collections.immutable\\8.0.0\\system.collections.immutable.8.0.0.nupkg.sha512",
     "C:\\Users\\jesse\\.nuget\\packages\\system.diagnostics.diagnosticsource\\5.0.0\\system.diagnostics.diagnosticsource.5.0.0.nupkg.sha512",

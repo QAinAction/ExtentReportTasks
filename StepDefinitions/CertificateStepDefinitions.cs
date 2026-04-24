@@ -1,6 +1,6 @@
-using CompetitionAutomationtest.Pages;
-using CompetitionAutomationtest.Utilities;
-using CompetitionTests.Pages;
+using ExtentReportTasks.Pages;
+using ExtentReportTasks.Utilities;
+
 using NUnit.Framework;
 using OpenQA.Selenium;
 

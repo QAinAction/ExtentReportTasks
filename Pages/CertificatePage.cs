@@ -1,4 +1,5 @@
-﻿using CompetitionAutomationtest.Utilities;
+﻿
+using ExtentReportTasks.Utilities;
 using NUnit.Framework;
 using OpenQA.Selenium;
 using OpenQA.Selenium.Support.UI;
@@ -10,7 +11,7 @@ using System.Threading.Tasks;
 using Assert = NUnit.Framework.Assert;
 using Is = NUnit.Framework.Is;
 
-namespace CompetitionTests.Pages
+namespace ExtentReportTasks.Pages
 {
     public class CertificatePage
     {
@@ -38,7 +39,7 @@ namespace CompetitionTests.Pages
         {
             _driver = driver;
            _wait = new WebDriverWait(_driver, TimeSpan.FromSeconds(30)); // Increased to 30-second timeout
-           helpers = new Helpers(driver);
+            helpers = new Helpers(driver);
         }
          public void ClickCertificateTab()
         {

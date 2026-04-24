@@ -1,11 +1,11 @@
-using CompetitionAutomationtest.Pages;
-using CompetitionAutomationtest.Utilities;
+using ExtentReportTasks.Pages;
+using ExtentReportTasks.Utilities;
 using NUnit.Framework;
 using OpenQA.Selenium;
 
 
 
-namespace CompetitionAutomationtest.StepDefinition
+namespace ExtentReportTasks.StepDefinition
 {
     [Binding]
     public class EducationStepDefinitions

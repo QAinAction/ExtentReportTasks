@@ -2,14 +2,14 @@
 using AventStack.ExtentReports.Gherkin;
 using AventStack.ExtentReports.Gherkin.Model;
 using AventStack.ExtentReports.Reporter;
-using CompetitionAutomationtest.Pages;
-using CompetitionTests.Pages;
+using ExtentReportTasks.Pages;
+
 using OpenQA.Selenium;
 using OpenQA.Selenium.Chrome;
 using Reqnroll;
 using Reqnroll.BoDi;
 
-namespace CompetitionAutomationtest.Utilities
+namespace ExtentReportTasks.Utilities
 {
     [Binding]
     public class WebDriverHooks

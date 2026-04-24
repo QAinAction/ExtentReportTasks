@@ -9,7 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Newtonsoft.Json.Linq;
 
-namespace CompetitionAutomationtest.Utilities
+namespace ExtentReportTasks.Utilities
 {
     public class Helpers
     {

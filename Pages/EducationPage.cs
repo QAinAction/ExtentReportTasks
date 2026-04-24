@@ -1,4 +1,4 @@
-﻿using CompetitionAutomationtest.Utilities;
+﻿using ExtentReportTasks.Utilities;
 using NUnit.Framework;
 using OpenQA.Selenium;
 using OpenQA.Selenium.Support.UI;
@@ -12,7 +12,7 @@ using System.Threading.Tasks;
 using Assert = NUnit.Framework.Assert;
 using Is = NUnit.Framework.Is;
 
-namespace CompetitionAutomationtest.Pages
+namespace ExtentReportTasks.Pages
 {
     public class EducationPage
     {
