@@ -1,0 +1,32 @@
+{
+  "loginCredentials": 
+    {
+      "Email_address": "lija2512@gmail.com",
+      "Password": "123456",
+      "Profile_Name": "Hi Lija",
+      "invalid_Email_address": "lija2512@.com",
+      "invalid_Password": "12345"
+
+    },
+  "education": {
+    "UniversityName1": "MIT",
+    "Country1": "Australia",
+    "Title1": "BArch",
+    "Degree1": "Computer Applications",
+    "GraduationYear1": "2020",
+    "Updated_UniversityName1": "Harvard University",
+    "UniversityName2": "LA trobe",
+    "Updated_UniversityName2": "IIT",
+    "UniversityName3": "RMIT"
+  },
+
+  "certifications": {
+    "Certificate": "ISTQB",
+    "CertificedFrom": "Testing Board",
+    "Year": "2022",
+    "Updated_Certificate": "Azure Devops",
+    "Certificate1": "AWS",
+    "CertificedFrom1": "Microsoft",
+    "Year1": "2023"
+  },
+}

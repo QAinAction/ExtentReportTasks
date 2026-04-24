@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExtentReportTasks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec70d7a7582d9272ca832cbd884b3adcd3f36c5b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExtentReportTasks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExtentReportTasks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
