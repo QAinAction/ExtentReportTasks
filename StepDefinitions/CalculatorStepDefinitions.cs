@@ -1,4 +1,4 @@
-namespace ExtentReportTasks.StepDefinitions
+namespace CompetitionAutomationtest.StepDefinitions
 {
     [Binding]
     public sealed class CalculatorStepDefinitions
